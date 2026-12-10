@@ -53,6 +53,7 @@ We organize the papers by [research areas](#paper-by-research-area) for challeng
 
 * Federated Learning Comic [[Google Blog]](https://federated.withgoogle.com/)
 * Federated Learning: Collaborative Machine Learning without Centralized Training Data [[Google Blog]](http://ai.googleblog.com/2017/04/federated-learning-collaborative.html)
+* Federated Learning with Differential Privacy [[I ❤ PETs Guide]](https://i-love-pets.github.io/pet-architectures/fl-differential-privacy/)
 
 
 ### Survey
