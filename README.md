@@ -101,6 +101,8 @@ We organize the papers by [research areas](#paper-by-research-area) for challeng
   * A modular and model agnostic framework for hierarchical federated machine learning [[Paper]](https://arxiv.org/abs/2103.00148)
 * FRACTAL [[Github]](https://github.com/Fractal-Compute-Orchestrations/FractalWorkspace) [[Docs]](https://github.com/Fractal-Compute-Orchestrations/FractalCore/tree/main/docs)
   * A decentralized framework for federated learning and training models on Android and edge devices
+* FLIP [[Github]](https://github.com/londonaicentre/FLIP) [[Docs]](https://londonaicentreflip.readthedocs.io/en/latest/)
+  * Federated Learning Interoperability Platform for training and evaluating medical imaging AI models across hospitals, with NVIDIA FLARE and Flower backends
 
 
 ### Company
