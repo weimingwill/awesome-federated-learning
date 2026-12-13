@@ -104,6 +104,8 @@ We organize the papers by [research areas](#paper-by-research-area) for challeng
   * A decentralized framework for federated learning and training models on Android and edge devices
 * FLIP [[Github]](https://github.com/londonaicentre/FLIP) [[Docs]](https://londonaicentreflip.readthedocs.io/en/latest/)
   * Federated Learning Interoperability Platform for training and evaluating medical imaging AI models across hospitals, with NVIDIA FLARE and Flower backends
+* Hive [[Github]](https://github.com/straubventures/hive) [[Web]](https://thehivenet.web.app)
+  * Open volunteer network that trains small open models with DiLoCo-style rounds (local steps, then FedAvg-like outer averaging) across browser tabs and desktop workers
 
 
 ### Company
