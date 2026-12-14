@@ -11,6 +11,7 @@
 * Federated Learning and Differential Privacy: Software tools analysis, the Sherpa.ai FL framework and methodological guidelines for preserving data privacy [[Paper]](https://arxiv.org/abs/2007.00914) (Startup)
 * Flower: A Friendly Federated Learning Framework [[Paper]](https://arxiv.org/abs/2007.14390)
 * Demonstration of Federated Learning in a Resource-Constrained Networked Environment [[Paper]](https://ieeexplore.ieee.org/document/8784064)
+* Speed Up Federated Learning in Heterogeneous Environments: A Dynamic Tiering Approach (DTFL) [[Paper]](https://doi.org/10.1109/JIOT.2024.3468511) [[Github]](https://github.com/mahmoudsajjadi/DTFL) [IEEE IoT Journal 2025]
 
 ## Frameworks
 

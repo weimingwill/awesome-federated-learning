@@ -8,6 +8,7 @@
 * Can Decentralized Algorithms Outperform Centralized Algorithms? A Case Study for Decentralized Parallel Stochastic Gradient Descent [[Paper]](https://arxiv.org/pdf/1705.09056.pdf)
 * Matcha: Speeding Up Decentralized SGD via Matching Decomposition Sampling [[Paper]](https://arxiv.org/pdf/1905.09435.pdf)
 * Biscotti: A Ledger for Private and Secure Peer-to-Peer Machine Learning [[Paper]](https://arxiv.org/pdf/1811.09904.pdf)
+* Communication-Efficient Training Workload Balancing for Decentralized Multi-Agent Learning (ComDML) [[Paper]](https://doi.org/10.1109/ICDCS60910.2024.00062) [[Github]](https://github.com/mahmoudsajjadi/ComDML) [IEEE ICDCS 2024]
 
 ## Incentive Mechanism
 
