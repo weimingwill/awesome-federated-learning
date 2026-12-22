@@ -104,6 +104,8 @@ We organize the papers by [research areas](#paper-by-research-area) for challeng
   * A decentralized framework for federated learning and training models on Android and edge devices
 * FLIP [[Github]](https://github.com/londonaicentre/FLIP) [[Docs]](https://londonaicentreflip.readthedocs.io/en/latest/)
   * Federated Learning Interoperability Platform for training and evaluating medical imaging AI models across hospitals, with NVIDIA FLARE and Flower backends
+* ORI Federated LoRA Clearinghouse [[Github]](https://github.com/chanathepb-netizen/ori-sovereign-portal) [[Models]](https://huggingface.co/DDDD4xori/ori-qwen25-7b-two-souls-lora)
+  * Decentralized 4-bit QLoRA federated training and hybrid bounty clearinghouse with `keccak256` commit-reveal anti-plagiarism, hidden-eval verification, `TIES-LoRA/FedAvg` merge planning, and Base Mainnet AI-BOM anchoring
 
 
 ### Company
